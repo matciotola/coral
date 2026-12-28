@@ -1,0 +1,14 @@
+# Python 3.12. PyTorch and NumPy are the versions used for the experiments in the paper.
+torch==2.7.0
+torchvision==0.22.0
+numpy==1.26.4
+scipy==1.17.1
+rasterio==1.4.4
+h5py==3.16.0
+pillow
+# SAM3 (separate license, see README) and the packages it needs but does not declare
+einops==0.8.2
+pycocotools==2.0.11
+psutil
+setuptools<81
+sam3 @ git+https://github.com/facebookresearch/sam3@f6e51f59500a87c576c2df2323ce56b9fd7a12de
