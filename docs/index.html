@@ -121,7 +121,7 @@
       limited to a single global displacement: parallax, moving targets, spatial-response mismatch, and aliasing
       produce local errors that are often coherent within physical objects but discontinuous across their
       boundaries. This paper introduces an object-wise coregistration method that uses local correlation as
-      displacement evidence and regularizes it over object supports extracted from the panchromatic image.
+      displacement evidence and regularizes it over object-driven supports extracted from the panchromatic image.
       The correction avoids unstable pixel-wise warping while preserving object-level geometric consistency;
       for moving objects, the object-wise warping is applied over an extended support that covers both the
       PAN-derived footprint and the displaced MS source trace, reducing double-imprint artifacts between the
@@ -139,7 +139,7 @@
 <section id="method">
   <div class="container">
     <div class="section-label">Method</div>
-    <h2>CORAL Pipeline</h2>
+    <h2><span aria-hidden="true">🪸</span> CORAL Pipeline</h2>
     <p class="sub">
       Synthetic example with one building and one moving car. A global shift <i>s<sup>g</sup></i> first aligns the
       whole scene (<b>M</b> &rarr; <b>M</b><sup><i>g</i></sup>); each object is then moved by its own shift over an
