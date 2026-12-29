@@ -279,7 +279,7 @@
           <tr><td class="left">CFOG</td><td class="grp">0.054</td><td>0.237</td><td>0.944</td><td>0.784</td><td class="grp">0.049</td><td>0.238</td><td>0.979</td><td>0.849</td><td class="grp">0.042</td><td>0.270</td><td>0.983</td><td>0.834</td></tr>
           <tr><td class="left">XieLocal</td><td class="grp">0.051</td><td>0.230</td><td>0.942</td><td>0.784</td><td class="grp">0.033</td><td>0.225</td><td>0.980</td><td>0.851</td><td class="grp">0.027</td><td>0.266</td><td>0.983</td><td>0.833</td></tr>
           <tr><td class="left">TVL1</td><td class="grp">0.048</td><td>0.230</td><td>0.944</td><td>0.786</td><td class="grp">0.030</td><td class="best">0.224</td><td>0.981</td><td>0.851</td><td class="grp">0.022</td><td>0.263</td><td>0.984</td><td>0.834</td></tr>
-          <tr><td class="left">GeFolki</td><td class="grp">0.051</td><td>0.229</td><td>0.942</td><td>0.784</td><td class="grp">0.033</td><td class="best">0.224</td><td>0.981</td><td>0.851</td><td class="grp">0.026</td><td>0.263</td><td>0.983</td><td>0.834</td></tr>
+          <tr><td class="left">GeFolki</td><td class="grp">0.051</td><td>0.229</td><td>0.942</td><td>0.784</td><td class="grp">0.033</td><td class="best">0.224</td><td>0.980</td><td>0.851</td><td class="grp">0.026</td><td>0.263</td><td>0.983</td><td>0.834</td></tr>
           <tr><td class="left">Harmonization</td><td class="grp best">0.009</td><td>0.248</td><td>0.969</td><td>0.792</td><td class="grp best">0.001</td><td>0.303</td><td class="best">0.999</td><td>0.866</td><td class="grp">0.009</td><td>0.356</td><td>0.996</td><td>0.839</td></tr>
           <tr class="ours"><td class="left">CORAL w/o harm. (ours)</td><td class="grp">0.050</td><td>0.227</td><td>0.943</td><td>0.786</td><td class="grp">0.035</td><td>0.226</td><td>0.980</td><td>0.850</td><td class="grp">0.026</td><td class="best">0.262</td><td>0.984</td><td>0.834</td></tr>
           <tr class="ours"><td class="left">CORAL (ours)</td><td class="grp">0.015</td><td class="best">0.224</td><td class="best">0.976</td><td class="best">0.811</td><td class="grp best">0.001</td><td>0.307</td><td class="best">0.999</td><td class="best">0.867</td><td class="grp best">0.004</td><td>0.345</td><td class="best">0.998</td><td class="best">0.842</td></tr>
@@ -288,7 +288,7 @@
     </div>
 
     <h2 style="margin-top:44px;">Full-Resolution Downstream Metrics</h2>
-    <p class="sub">D<sub>&lambda;</sub> scaled &times;10. All lower is better. Best per column in <strong>bold</strong>. WV2 omitted (different pansharpening protocol).</p>
+    <p class="sub">D<sub>s</sub> scaled &times;10. All lower is better. Best per column in <strong>bold</strong>.</p>
 
     <p style="font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;">PRACS</p>
     <div class="table-wrap" style="margin-bottom:24px;">
@@ -297,24 +297,26 @@
           <tr>
             <th class="left" rowspan="2">Method</th>
             <th colspan="3" class="grp">WorldView-3</th>
+            <th colspan="3" class="grp">WorldView-2</th>
             <th colspan="3" class="grp">GeoEye-1</th>
           </tr>
           <tr>
             <th class="grp">D<sub>&lambda;</sub>&darr;</th><th>D<sub>s</sub>&darr;</th><th>D<sub>&rho;</sub>&darr;</th>
             <th class="grp">D<sub>&lambda;</sub>&darr;</th><th>D<sub>s</sub>&darr;</th><th>D<sub>&rho;</sub>&darr;</th>
+            <th class="grp">D<sub>&lambda;</sub>&darr;</th><th>D<sub>s</sub>&darr;</th><th>D<sub>&rho;</sub>&darr;</th>
           </tr>
         </thead>
         <tbody>
-          <tr><td class="left">No coregistration</td><td class="grp">0.026</td><td>0.237</td><td>0.195</td><td class="grp">0.020</td><td>0.283</td><td>0.205</td></tr>
-          <tr><td class="left">ECCAffine</td><td class="grp">0.034</td><td>1.528</td><td>0.238</td><td class="grp">0.016</td><td>0.247</td><td>0.200</td></tr>
-          <tr><td class="left">HOPC</td><td class="grp">0.021</td><td>0.205</td><td>0.190</td><td class="grp">0.016</td><td>0.245</td><td>0.200</td></tr>
-          <tr><td class="left">CFOG</td><td class="grp">0.034</td><td>0.258</td><td>0.193</td><td class="grp">0.035</td><td>0.361</td><td>0.201</td></tr>
-          <tr><td class="left">XieLocal</td><td class="grp">0.022</td><td>0.205</td><td>0.189</td><td class="grp">0.017</td><td>0.242</td><td>0.200</td></tr>
-          <tr><td class="left">TVL1</td><td class="grp">0.019</td><td>0.201</td><td>0.191</td><td class="grp">0.015</td><td class="best">0.232</td><td>0.200</td></tr>
-          <tr><td class="left">GeFolki</td><td class="grp">0.021</td><td>0.202</td><td>0.190</td><td class="grp">0.016</td><td>0.241</td><td>0.200</td></tr>
-          <tr><td class="left">Harmonization</td><td class="grp">0.013</td><td>0.212</td><td>0.205</td><td class="grp">0.010</td><td>0.292</td><td>0.227</td></tr>
-          <tr class="ours"><td class="left">CORAL w/o harm. (ours)</td><td class="grp">0.021</td><td>0.198</td><td>0.187</td><td class="grp">0.016</td><td>0.238</td><td class="best">0.199</td></tr>
-          <tr class="ours"><td class="left">CORAL (ours)</td><td class="grp best">0.010</td><td class="best">0.183</td><td class="best">0.179</td><td class="grp best">0.009</td><td>0.263</td><td>0.214</td></tr>
+          <tr><td class="left">No coregistration</td><td class="grp">0.026</td><td>0.237</td><td>0.195</td><td class="grp">0.016</td><td>0.259</td><td>0.232</td><td class="grp">0.020</td><td>0.283</td><td>0.205</td></tr>
+          <tr><td class="left">ECCAffine</td><td class="grp">0.034</td><td>1.528</td><td>0.238</td><td class="grp">0.013</td><td>0.240</td><td>0.224</td><td class="grp">0.016</td><td>0.247</td><td>0.200</td></tr>
+          <tr><td class="left">HOPC</td><td class="grp">0.021</td><td>0.205</td><td>0.190</td><td class="grp">0.013</td><td>0.237</td><td>0.223</td><td class="grp">0.016</td><td>0.245</td><td>0.200</td></tr>
+          <tr><td class="left">CFOG</td><td class="grp">0.034</td><td>0.258</td><td>0.193</td><td class="grp">0.029</td><td>0.336</td><td>0.230</td><td class="grp">0.035</td><td>0.361</td><td>0.201</td></tr>
+          <tr><td class="left">XieLocal</td><td class="grp">0.022</td><td>0.205</td><td>0.189</td><td class="grp">0.013</td><td>0.234</td><td class="best">0.223</td><td class="grp">0.017</td><td>0.242</td><td>0.200</td></tr>
+          <tr><td class="left">TVL1</td><td class="grp">0.019</td><td>0.201</td><td>0.190</td><td class="grp">0.012</td><td>0.233</td><td>0.223</td><td class="grp">0.015</td><td class="best">0.232</td><td>0.200</td></tr>
+          <tr><td class="left">GeFolki</td><td class="grp">0.021</td><td>0.202</td><td>0.190</td><td class="grp">0.013</td><td>0.233</td><td>0.223</td><td class="grp">0.016</td><td>0.241</td><td>0.200</td></tr>
+          <tr><td class="left">Harmonization</td><td class="grp">0.013</td><td>0.212</td><td>0.205</td><td class="grp">0.008</td><td>0.311</td><td>0.246</td><td class="grp">0.010</td><td>0.292</td><td>0.227</td></tr>
+          <tr class="ours"><td class="left">CORAL w/o harm. (ours)</td><td class="grp">0.021</td><td>0.198</td><td>0.187</td><td class="grp">0.013</td><td class="best">0.231</td><td>0.224</td><td class="grp">0.016</td><td>0.238</td><td class="best">0.199</td></tr>
+          <tr class="ours"><td class="left">CORAL (ours)</td><td class="grp best">0.010</td><td class="best">0.183</td><td class="best">0.179</td><td class="grp best">0.008</td><td>0.320</td><td>0.247</td><td class="grp best">0.009</td><td>0.265</td><td>0.216</td></tr>
         </tbody>
       </table>
     </div>
@@ -326,24 +328,26 @@
           <tr>
             <th class="left" rowspan="2">Method</th>
             <th colspan="3" class="grp">WorldView-3</th>
+            <th colspan="3" class="grp">WorldView-2</th>
             <th colspan="3" class="grp">GeoEye-1</th>
           </tr>
           <tr>
             <th class="grp">D<sub>&lambda;</sub>&darr;</th><th>D<sub>s</sub>&darr;</th><th>D<sub>&rho;</sub>&darr;</th>
             <th class="grp">D<sub>&lambda;</sub>&darr;</th><th>D<sub>s</sub>&darr;</th><th>D<sub>&rho;</sub>&darr;</th>
+            <th class="grp">D<sub>&lambda;</sub>&darr;</th><th>D<sub>s</sub>&darr;</th><th>D<sub>&rho;</sub>&darr;</th>
           </tr>
         </thead>
         <tbody>
-          <tr><td class="left">No coregistration</td><td class="grp">0.012</td><td>0.295</td><td>0.065</td><td class="grp">0.009</td><td>0.301</td><td>0.100</td></tr>
-          <tr><td class="left">ECCAffine</td><td class="grp">0.010</td><td>2.566</td><td>0.171</td><td class="grp">0.008</td><td>0.210</td><td>0.087</td></tr>
-          <tr><td class="left">HOPC</td><td class="grp">0.009</td><td>0.228</td><td>0.059</td><td class="grp">0.008</td><td>0.205</td><td>0.087</td></tr>
-          <tr><td class="left">CFOG</td><td class="grp">0.022</td><td>0.249</td><td>0.062</td><td class="grp">0.027</td><td>0.310</td><td>0.090</td></tr>
-          <tr><td class="left">XieLocal</td><td class="grp">0.010</td><td>0.224</td><td>0.059</td><td class="grp">0.008</td><td>0.199</td><td>0.087</td></tr>
-          <tr><td class="left">TVL1</td><td class="grp">0.009</td><td>0.211</td><td>0.059</td><td class="grp best">0.007</td><td>0.158</td><td>0.086</td></tr>
-          <tr><td class="left">GeFolki</td><td class="grp">0.009</td><td>0.227</td><td>0.059</td><td class="grp best">0.007</td><td>0.190</td><td>0.086</td></tr>
-          <tr><td class="left">Harmonization</td><td class="grp">0.011</td><td>0.084</td><td>0.052</td><td class="grp">0.010</td><td>0.082</td><td>0.097</td></tr>
-          <tr class="ours"><td class="left">CORAL w/o harm. (ours)</td><td class="grp">0.009</td><td>0.214</td><td>0.058</td><td class="grp">0.008</td><td>0.184</td><td class="best">0.085</td></tr>
-          <tr class="ours"><td class="left">CORAL (ours)</td><td class="grp best">0.008</td><td class="best">0.072</td><td class="best">0.046</td><td class="grp">0.008</td><td class="best">0.047</td><td>0.090</td></tr>
+          <tr><td class="left">No coregistration</td><td class="grp">0.012</td><td>0.295</td><td>0.065</td><td class="grp">0.008</td><td>0.190</td><td>0.128</td><td class="grp">0.009</td><td>0.301</td><td>0.100</td></tr>
+          <tr><td class="left">ECCAffine</td><td class="grp">0.010</td><td>2.566</td><td>0.171</td><td class="grp">0.007</td><td>0.141</td><td>0.119</td><td class="grp">0.007</td><td>0.210</td><td>0.087</td></tr>
+          <tr><td class="left">HOPC</td><td class="grp">0.009</td><td>0.228</td><td>0.059</td><td class="grp">0.007</td><td>0.133</td><td>0.118</td><td class="grp">0.007</td><td>0.205</td><td>0.087</td></tr>
+          <tr><td class="left">CFOG</td><td class="grp">0.022</td><td>0.249</td><td>0.061</td><td class="grp">0.022</td><td>0.226</td><td>0.124</td><td class="grp">0.027</td><td>0.310</td><td>0.090</td></tr>
+          <tr><td class="left">XieLocal</td><td class="grp">0.010</td><td>0.224</td><td>0.059</td><td class="grp">0.007</td><td>0.126</td><td>0.117</td><td class="grp">0.008</td><td>0.199</td><td>0.087</td></tr>
+          <tr><td class="left">TVL1</td><td class="grp">0.009</td><td>0.211</td><td>0.059</td><td class="grp best">0.006</td><td>0.112</td><td>0.117</td><td class="grp best">0.007</td><td>0.158</td><td>0.086</td></tr>
+          <tr><td class="left">GeFolki</td><td class="grp">0.009</td><td>0.227</td><td>0.059</td><td class="grp">0.007</td><td>0.127</td><td>0.118</td><td class="grp">0.007</td><td>0.190</td><td>0.086</td></tr>
+          <tr><td class="left">Harmonization</td><td class="grp">0.011</td><td>0.084</td><td>0.052</td><td class="grp">0.008</td><td>0.088</td><td>0.133</td><td class="grp">0.010</td><td>0.082</td><td>0.097</td></tr>
+          <tr class="ours"><td class="left">CORAL w/o harm. (ours)</td><td class="grp">0.009</td><td>0.213</td><td>0.057</td><td class="grp">0.007</td><td>0.126</td><td class="best">0.117</td><td class="grp">0.008</td><td>0.184</td><td class="best">0.085</td></tr>
+          <tr class="ours"><td class="left">CORAL (ours)</td><td class="grp best">0.008</td><td class="best">0.072</td><td class="best">0.046</td><td class="grp">0.007</td><td class="best">0.080</td><td>0.131</td><td class="grp">0.009</td><td class="best">0.050</td><td>0.092</td></tr>
         </tbody>
       </table>
     </div>
